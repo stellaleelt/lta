@@ -1,0 +1,6 @@
+{
+  "name": "Singapore Live Carpark Availability",
+  "description": "Real-time carpark lot availability across Singapore (HDB, LTA, and URA) with interactive map, live search, lot status indicators, and nearest carpark finder.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
